@@ -1,0 +1,7 @@
+stage,field,rule,violations
+raw,contract,allowed,1136
+raw,plan_id,allowed,7
+raw,plan_id,required,5
+raw,support_calls_30d,required,25
+raw,ALL,rows_with_any_violation,1157
+clean,ALL,rows_with_any_violation,0

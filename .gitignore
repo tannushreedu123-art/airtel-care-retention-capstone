@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+part_d_model.py.broken_backup
+part_d_model.recovered.py
+data/care.db
